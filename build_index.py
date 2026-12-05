@@ -1,8 +1,28 @@
 #!/usr/bin/env python3
 """Builds index.json from every <folder>/theme.json; with --check, only validates (for pull requests)."""
-import json, os, re, sys
+import json, os, re, sys, zipfile
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
+
+# A theme uploaded as a zip (Solanum's Share Theme… without gh, or GitHub's upload page): unpacked into its folder,
+# the zip removed. Only entries inside the repository, and a zip that doesn't hold a folder gets one named after it.
+for name in sorted(os.listdir(ROOT)):
+    if not name.lower().endswith(".zip") or "--check" in sys.argv:
+        continue
+    path = os.path.join(ROOT, name)
+    with zipfile.ZipFile(path) as z:
+        entries = [e for e in z.namelist() if not e.startswith("__MACOSX/") and not os.path.basename(e).startswith(".")]
+        tops = {e.split("/")[0] for e in entries}
+        prefix = "" if len(tops) == 1 and all("/" in e for e in entries) else os.path.splitext(name)[0] + "/"
+        for e in entries:
+            target = os.path.normpath(os.path.join(ROOT, prefix + e))
+            if not target.startswith(ROOT + os.sep) or e.endswith("/"):
+                continue
+            os.makedirs(os.path.dirname(target), exist_ok=True)
+            with z.open(e) as src, open(target, "wb") as dst:
+                dst.write(src.read())
+    os.remove(path)
+    print(f"unpacked {name}")
 HEX = re.compile(r"^#[0-9A-Fa-f]{6}([0-9A-Fa-f]{2})?$")
 MAX_FILE = 5 * 1024 * 1024
 problems, themes = [], []

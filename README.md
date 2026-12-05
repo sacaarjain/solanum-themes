@@ -30,6 +30,6 @@ my-theme/
 
 ## Adding yours
 
-In Solanum, open **Settings › Themes**, pick your theme and choose **Share Theme…**. That opens a pull request here, using GitHub's `gh` if you're signed in, or else a zip and this repository's upload page. When it's merged, `index.json` is rebuilt and the theme is in everyone's marketplace.
+In Solanum, open **Settings › Themes**, pick your theme and choose **Share Theme…**. That opens a pull request here, using GitHub's `gh` if you're signed in, or else a zip and this repository's upload page. An uploaded zip is unpacked into its folder for you. When it's merged, `index.json` is rebuilt and the theme is in everyone's marketplace.
 
 You can also open a pull request by hand that adds a folder like the one above. Keep pictures under 5 MB, and only use pictures you're allowed to share.
