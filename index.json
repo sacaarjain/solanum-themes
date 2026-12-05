@@ -1,4 +1,41 @@
 {
   "version": 1,
-  "themes": []
+  "themes": [
+    {
+      "id": "new-york-city",
+      "name": "New York City",
+      "author": "",
+      "description": "",
+      "dark": true,
+      "background": "#562500",
+      "background2": "#02060B",
+      "foreground": "#FFFFFF",
+      "accent": "#E17500",
+      "ansi": [
+        "#220836",
+        "#F27C8E",
+        "#56F0B4",
+        "#ECE296",
+        "#6FBCFF",
+        "#9A80FF",
+        "#86EEF6",
+        "#CDE2EE",
+        "#4E6880",
+        "#FF9DAC",
+        "#82F6C8",
+        "#F5EDB2",
+        "#99D0FF",
+        "#CBBDFF",
+        "#ADF4FA",
+        "#F5FBFF"
+      ],
+      "image": "background.jpg",
+      "icon": "icon.gif",
+      "files": [
+        "new-york-city/background.jpg",
+        "new-york-city/icon.gif",
+        "new-york-city/theme.json"
+      ]
+    }
+  ]
 }

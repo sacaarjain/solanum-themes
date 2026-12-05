@@ -1,0 +1,32 @@
+{
+  "accent" : "#E17500",
+  "ansi" : [
+    "#220836",
+    "#F27C8E",
+    "#56F0B4",
+    "#ECE296",
+    "#6FBCFF",
+    "#9A80FF",
+    "#86EEF6",
+    "#CDE2EE",
+    "#4E6880",
+    "#FF9DAC",
+    "#82F6C8",
+    "#F5EDB2",
+    "#99D0FF",
+    "#CBBDFF",
+    "#ADF4FA",
+    "#F5FBFF"
+  ],
+  "background" : "#562500",
+  "background-image" : "background.jpg",
+  "background-image-blur" : 35.100000000000001,
+  "background-image-tint" : 0.29999999999999999,
+  "background2" : "#02060B",
+  "chrome" : "#0A2C4C",
+  "cursor" : "#C30000",
+  "foreground" : "#FFFFFF",
+  "icon" : "icon.gif",
+  "name" : "New York City",
+  "selection" : "#F27C8E4D"
+}
