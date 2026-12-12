@@ -38,6 +38,42 @@
       ]
     },
     {
+      "id": "hyperlight-drifter",
+      "name": "Hyperlight Drifter",
+      "author": "sacaarjain",
+      "description": "",
+      "dark": true,
+      "background": "#32080E",
+      "background2": "#000000",
+      "foreground": "#E6F4FC",
+      "accent": "#FF9DAC",
+      "ansi": [
+        "#1B3046",
+        "#F27C8E",
+        "#56F0B4",
+        "#ECE296",
+        "#6FBCFF",
+        "#B3A0FF",
+        "#86EEF6",
+        "#CDE2EE",
+        "#4E6880",
+        "#FF9DAC",
+        "#82F6C8",
+        "#F5EDB2",
+        "#99D0FF",
+        "#CBBDFF",
+        "#ADF4FA",
+        "#F5FBFF"
+      ],
+      "image": "background.png",
+      "icon": "icon.gif",
+      "files": [
+        "hyperlight-drifter/background.png",
+        "hyperlight-drifter/icon.gif",
+        "hyperlight-drifter/theme.json"
+      ]
+    },
+    {
       "id": "new-york-city",
       "name": "New York City",
       "author": "",
