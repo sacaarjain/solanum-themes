@@ -1,0 +1,32 @@
+{
+  "accent" : "#FF9DAC",
+  "ansi" : [
+    "#1B3046",
+    "#F27C8E",
+    "#56F0B4",
+    "#ECE296",
+    "#6FBCFF",
+    "#B3A0FF",
+    "#86EEF6",
+    "#CDE2EE",
+    "#4E6880",
+    "#FF9DAC",
+    "#82F6C8",
+    "#F5EDB2",
+    "#99D0FF",
+    "#CBBDFF",
+    "#ADF4FA",
+    "#F5FBFF"
+  ],
+  "author" : "sacaarjain",
+  "background" : "#32080E",
+  "background-image" : "background.png",
+  "background-image-blur" : 17,
+  "background-image-tint" : 0.5,
+  "background2" : "#000000",
+  "chrome" : "#0A2C4C",
+  "cursor" : "#56F0B4",
+  "foreground" : "#E6F4FC",
+  "icon" : "icon.gif",
+  "name" : "Hyperlight Drifter"
+}
